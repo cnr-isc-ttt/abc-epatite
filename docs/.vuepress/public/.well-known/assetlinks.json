@@ -1,5 +1,0 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target" : { "namespace": "android_app", "package_name": "it.cnr.isc.abcepatite",
-               "sha256_cert_fingerprints": ["DD:05:A8:96:E4:D5:E6:6E:7D:96:9B:D3:C2:4E:4A:7E:77:D3:7E:48:81:9B:22:35:E0:40:D4:9F:A3:48:C3:AD"] }
-}]
